@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+results/
+benchmark_results.json
+*.csv
+.idea/
+.vscode/
+.DS_Store
